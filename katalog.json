@@ -1,0 +1,258 @@
+{
+ "aciklama": "Platform dışı indirim kaynakları. Her kayıt bir kaynaktan elle ya da toplayıcıyla alınır; tarihler kaynağın yazdığı gibidir. 'dogrulama' kaydın en son kontrol edildiği gün. Tarihi bilinmeyen kayıtlar fiyata uygulanmaz, yalnızca 'olası fırsat' olarak gösterilir. Katalog GitHub'daki kupon-katalog deposunda yayınlanır; uygulama her açılışta indirir, daha yeni sürümse kullanır.",
+ "kampanyalar": [
+  {
+   "id": "akbank-mastercard150-ys",
+   "ad": "Mastercard logolu Akbank Kart ile Cuma günleri 600 TL'ye 150 TL",
+   "saglayici": "Akbank / Mastercard",
+   "tur": "banka",
+   "platformlar": [
+    "yemeksepeti"
+   ],
+   "kosul": {
+    "kart": [
+     "mastercard"
+    ],
+    "gunler": [
+     5
+    ],
+    "enAzSepet": 600,
+    "kanal": "uygulama",
+    "sinir": "Ayda 1, toplam 3 kez",
+    "not": "Kart Masterpass'e kayıtlı olmalı"
+   },
+   "odul": {
+    "tur": "aninda",
+    "tutar": 150
+   },
+   "uygulama": {
+    "yontem": "kod",
+    "kod": "mastercard150"
+   },
+   "birlesir": false,
+   "baslangic": "2025-12-12",
+   "bitis": "2026-02-13",
+   "kaynak": "https://www.akbank.com/kampanyalar/mastercard-yemeksepeti-kampanyasi",
+   "dogrulama": "2026-12-13"
+  },
+  {
+   "id": "akbank-chippara-ys-mayis",
+   "ad": "Akbank Kart ile 600 TL ve üzeri Yemeksepeti harcamasına 75 TL chip-para",
+   "saglayici": "Akbank",
+   "tur": "banka",
+   "platformlar": [
+    "yemeksepeti"
+   ],
+   "kosul": {
+    "kart": [
+     "axess",
+     "wings"
+    ],
+    "enAzSepet": 600,
+    "kanal": "hepsi",
+    "sinir": "Toplam 375 TL'ye kadar"
+   },
+   "odul": {
+    "tur": "puan",
+    "tutar": 75,
+    "birim": "chip-para"
+   },
+   "uygulama": {
+    "yontem": "kart-ile-ode"
+   },
+   "birlesir": true,
+   "baslangic": "2026-05-01",
+   "bitis": "2026-05-31",
+   "kaynak": "https://www.akbank.com/kampanyalar/kredikarti-yemeksepeti-chippara-kampanyasi",
+   "dogrulama": "2026-12-13"
+  },
+  {
+   "id": "isbank-maximiles-black-tgo",
+   "ad": "Maximiles Black / Privia Black ile Trendyol Go'da 1.000 TL üzeri siparişe tüm indirimlere ek %20",
+   "saglayici": "İş Bankası",
+   "tur": "banka",
+   "platformlar": [
+    "trendyol"
+   ],
+   "kosul": {
+    "kart": [
+     "maximiles-black"
+    ],
+    "enAzSepet": 1000,
+    "kanal": "hepsi"
+   },
+   "odul": {
+    "tur": "aninda",
+    "yuzde": 20
+   },
+   "uygulama": {
+    "yontem": "kart-ile-ode"
+   },
+   "birlesir": true,
+   "baslangic": "2026-04-13",
+   "bitis": "2026-04-30",
+   "kaynak": "https://www.isbank.com.tr/kampanyalar/trendyol-go-by-uber-eats-yemek-siparislerinizde-indirim",
+   "dogrulama": "2026-12-13",
+   "not": "Bankanın sayfası 'kampanya bulunamadı' diyor; geçmiş kampanyalar arasında 13 Nisan 2026 tarihli. Bitiş tarihi sayfada okunamadı, ay sonu varsayıldı."
+  },
+  {
+   "id": "paramkart-troy-ys-haftasonu",
+   "ad": "TROY logolu ParamKart ile hafta sonu 500 TL'ye 100 TL",
+   "saglayici": "Param",
+   "tur": "odeme-kurulusu",
+   "platformlar": [
+    "yemeksepeti"
+   ],
+   "kosul": {
+    "kart": [
+     "paramkart"
+    ],
+    "gunler": [
+     6,
+     0
+    ],
+    "enAzSepet": 500,
+    "kanal": "hepsi"
+   },
+   "odul": {
+    "tur": "aninda",
+    "tutar": 100
+   },
+   "uygulama": {
+    "yontem": "kart-ile-ode"
+   },
+   "birlesir": null,
+   "baslangic": null,
+   "bitis": null,
+   "kaynak": "https://param.com.tr/en/advantages/paramkart-holders-get-a-100-tl-discount-on-yemeksepeti-303",
+   "dogrulama": "2026-12-13",
+   "not": "Kampanya sayfası var ama tarih ve koşul metni okunamadı; doğrulanmadan fiyata uygulanmaz."
+  },
+  {
+   "id": "maximum-maxipuan-ys-yuzde10",
+   "ad": "Yemeksepeti'nde %10 MaxiPuan",
+   "saglayici": "İş Bankası Maximum",
+   "tur": "banka",
+   "platformlar": [
+    "yemeksepeti"
+   ],
+   "kosul": {
+    "kart": [
+     "maximum"
+    ],
+    "kanal": "hepsi"
+   },
+   "odul": {
+    "tur": "puan",
+    "yuzde": 10,
+    "birim": "MaxiPuan"
+   },
+   "uygulama": {
+    "yontem": "katil",
+    "katilmaYeri": "İşCep / Maximum Mobil"
+   },
+   "birlesir": true,
+   "baslangic": null,
+   "bitis": null,
+   "kaynak": "https://www.picodi.com/tr/yemeksepeti",
+   "dogrulama": "2026-12-13",
+   "not": "Yalnızca bir kupon sitesinde 'devam eden' diye geçiyor; bankanın kendi sayfasında doğrulanmadı."
+  },
+  {
+   "id": "trendyol-plus-tgo",
+   "ad": "Trendyol Plus üyelerine Trendyol Go'da 300 TL indirim",
+   "saglayici": "Trendyol",
+   "tur": "uyelik",
+   "platformlar": [
+    "trendyol"
+   ],
+   "kosul": {
+    "uyelik": [
+     "trendyol-plus"
+    ],
+    "kanal": "hepsi"
+   },
+   "odul": {
+    "tur": "aninda",
+    "tutar": 300
+   },
+   "uygulama": {
+    "yontem": "otomatik"
+   },
+   "birlesir": false,
+   "baslangic": null,
+   "bitis": null,
+   "kaynak": "https://www.sikayetvar.com/trendyol/indirim/go",
+   "dogrulama": "2026-12-13",
+   "not": "Kullanıcı şikâyetlerinde geçiyor; koşul ve tarih resmî kaynakta doğrulanmadı."
+  },
+  {
+   "id": "operator-kodlari",
+   "ad": "Operatör kodları (Turkcell, Vodafone Yanımda, Türk Telekom Selfy/Prime)",
+   "saglayici": "Turkcell / Vodafone / Türk Telekom",
+   "tur": "operator",
+   "platformlar": [
+    "yemeksepeti",
+    "trendyol"
+   ],
+   "kosul": {
+    "operator": [
+     "turkcell",
+     "vodafone",
+     "turktelekom"
+    ]
+   },
+   "odul": {
+    "tur": "aninda"
+   },
+   "uygulama": {
+    "yontem": "kisisel-kod"
+   },
+   "birlesir": false,
+   "baslangic": null,
+   "bitis": null,
+   "kaynak": "https://www.sikayetvar.com/yemeksepeti/turkcell",
+   "dogrulama": "2026-12-13",
+   "not": "Kod kişiye özel gelir (operatör uygulaması ya da SMS). Çoğu ilk siparişe özeldir. Kodlarım'a eklenen kod fiyata uygulanır."
+  },
+  {
+   "id": "troy100-ys-haftasonu",
+   "ad": "TROY logolu kartla hafta sonu 500 TL'ye 100 TL (TROY100)",
+   "saglayici": "TROY / BKM",
+   "tur": "banka",
+   "platformlar": [
+    "yemeksepeti"
+   ],
+   "kosul": {
+    "kart": [
+     "troy"
+    ],
+    "gunler": [
+     6,
+     0
+    ],
+    "enAzSepet": 500,
+    "kanal": "uygulama",
+    "sinir": "Kullanıcı başına ayda 2, toplam 6 kez",
+    "not": "Teslimat ücreti alt limite dahil değil; iyzico ile ödeme dahil değil"
+   },
+   "odul": {
+    "tur": "aninda",
+    "tutar": 100
+   },
+   "uygulama": {
+    "yontem": "kod",
+    "kod": "TROY100"
+   },
+   "birlesir": false,
+   "baslangic": "2025-09-01",
+   "bitis": "2025-11-30",
+   "kaynak": "https://www.troyodeme.com/en/personal/campaigns-and-offers/troy-cardholders-gain-rewards-on-yemeksepeti-on-weekends",
+   "dogrulama": "2026-12-13",
+   "not": "Son bilinen dönem Eylül–Kasım 2025; yenilenirse tarih güncellenir"
+  }
+ ],
+ "surum": 2,
+ "yayin": "2026-12-13",
+ "bicim": "kupon-katalog/1"
+}
