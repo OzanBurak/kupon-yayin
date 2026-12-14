@@ -125,7 +125,7 @@
       "baslangic": null,
       "bitis": null,
       "kaynak": "https://param.com.tr/en/advantages/paramkart-holders-get-a-100-tl-discount-on-yemeksepeti-303",
-      "dogrulama": "2026-12-13",
+      "dogrulama": "2026-12-14",
       "not": "Kampanya sayfası var ama tarih ve koşul metni okunamadı; doğrulanmadan fiyata uygulanmaz."
     },
     {
@@ -248,7 +248,7 @@
       "baslangic": "2025-09-01",
       "bitis": "2025-11-30",
       "kaynak": "https://www.troyodeme.com/en/personal/campaigns-and-offers/troy-cardholders-gain-rewards-on-yemeksepeti-on-weekends",
-      "dogrulama": "2026-12-13",
+      "dogrulama": "2026-12-14",
       "not": "Son bilinen dönem Eylül–Kasım 2025; yenilenirse tarih güncellenir"
     },
     {
@@ -379,9 +379,196 @@
       "kaynak": "https://www.vakifkart.com.tr/kampanyalar/yemeksepeti-yemeksepeti-market-veya-yemeksepeti-mahalleden-500-tl-worldpuan-39753",
       "dogrulama": "2026-12-14",
       "not": "Süresi doldu; bankanın dönemsel tekrarladığı kampanya türü."
+    },
+    {
+      "id": "garanti-musteriol-tgo-1000-aralik",
+      "ad": "Garanti BBVA'ya ilk kez müşteri olana Trendyol Go'da 1.000 TL'ye 1.000 TL indirim",
+      "saglayici": "Garanti BBVA",
+      "tur": "banka",
+      "platformlar": [
+        "trendyol"
+      ],
+      "kosul": {
+        "kart": [
+          "bonus"
+        ],
+        "enAzSepet": 1000,
+        "kanal": "hepsi",
+        "sinir": "Kişi başı 1 kod",
+        "not": "Yalnızca ilk kez Garanti BBVA müşterisi olanlar (Garanti BBVA Mobil > Müşteri Olmak İstiyorum, promosyon kodu UBEREATS). Kod yalnızca Yemek sekmesinde, son kullanım 31.12.2026. Bonus kart başvurusu onaylanıp ilk harcama 1.000 TL ve üzeri olursa ayrıca 1.000 TL bonus (15.01–15.02.2027 arası kullanılır). Kart değeri en yakın seçenek olarak 'bonus'."
+      },
+      "odul": {
+        "tur": "aninda",
+        "tutar": 1000
+      },
+      "uygulama": {
+        "yontem": "kod"
+      },
+      "birlesir": false,
+      "baslangic": null,
+      "bitis": null,
+      "kaynak": "https://garantibbva.com.tr/kampanyalar/musteri-ol-trendyol-go-kampanyasi",
+      "dogrulama": "2026-12-14",
+      "not": "Resmî sayfada 1–31 Aralık 2026 olarak doğrulandı; yalnızca yeni müşteriye özel olduğu için tarihsiz tutuldu (uygulama yeni müşteri şartını denetleyemez)."
+    },
+    {
+      "id": "garanti-musteriol-migrosyemek-650-aralik",
+      "ad": "Garanti BBVA'ya ilk kez müşteri olana Migros Yemek'te 650 TL'ye 650 TL indirim",
+      "saglayici": "Garanti BBVA",
+      "tur": "banka",
+      "platformlar": [
+        "migros"
+      ],
+      "kosul": {
+        "kart": [
+          "bonus"
+        ],
+        "enAzSepet": 650,
+        "kanal": "hepsi",
+        "sinir": "Kişi başı 1 kod, tek kullanımlık",
+        "not": "Yalnızca ilk kez Garanti BBVA müşterisi olanlar (promosyon kodu MYEMEK26). Yalnızca online ödeme. Kod 15.01.2027'ye kadar kullanılır; diğer Migros Yemek kampanyalarıyla birleşmez. Bonus kart onaylanıp ilk 650 TL harcamada ayrıca 650 TL bonus. Kart değeri en yakın seçenek olarak 'bonus'."
+      },
+      "odul": {
+        "tur": "aninda",
+        "tutar": 650
+      },
+      "uygulama": {
+        "yontem": "kod"
+      },
+      "birlesir": false,
+      "baslangic": null,
+      "bitis": null,
+      "kaynak": "https://garantibbva.com.tr/kampanyalar/musteri-ol-migros-kampanyasi",
+      "dogrulama": "2026-12-14",
+      "not": "Resmî sayfada 1–31 Aralık 2026 katılım dönemiyle doğrulandı; yeni müşteriye özel olduğu için tarihsiz tutuldu."
+    },
+    {
+      "id": "yapikredi-musteriol-migrosyemek-1200-aralik",
+      "ad": "Yapı Kredi'ye ilk kez müşteri olana Migros Yemek'te ilk iki siparişe 1.200 TL'ye kadar iade",
+      "saglayici": "Yapı Kredi",
+      "tur": "banka",
+      "platformlar": [
+        "migros"
+      ],
+      "kosul": {
+        "kart": [
+          "world"
+        ],
+        "enAzSepet": 1200,
+        "kanal": "hepsi",
+        "sinir": "Yeni kredi kartıyla ilk iki harcama; toplam en fazla 1.200 TL",
+        "not": "Yalnızca Yapı Kredi'ye ilk kez müşteri olanlar (Yapı Kredi Mobil, referans kodu MIGROSYEMEK). İlk 2 siparişin toplamı 1.200 TL ve üzeri olmalı; harcama son günü 31.12.2026. Başka indirim, banka puanı ve Money ile birleşmez. Sayfa kart türü belirtmiyor, 'bireysel kredi kartı' diyor; en yakın seçenek 'world'."
+      },
+      "odul": {
+        "tur": "iade",
+        "tutar": 1200,
+        "enFazla": 1200
+      },
+      "uygulama": {
+        "yontem": "kod"
+      },
+      "birlesir": false,
+      "baslangic": null,
+      "bitis": null,
+      "kaynak": "https://www.migros.com.tr/yemek/yapikredi-x-migros-yemek-x-2cef",
+      "dogrulama": "2026-12-14",
+      "not": "Migros Yemek'in resmî kampanya sayfasında 1–31 Aralık 2026 olarak doğrulandı; yeni müşteriye özel olduğu için tarihsiz tutuldu. Sayfadaki iade yükleme tarihi '10 Ocak 2026' yazım hatası olabilir."
+    },
+    {
+      "id": "on-maximum-migrosyemek-yuzde50",
+      "ad": "ON Dijital'e ilk kez müşteri olana Migros Yemek'te 12 ay %50 iade (ayda en fazla 300 TL)",
+      "saglayici": "ON Dijital Bankacılık (Burgan Bank)",
+      "tur": "banka",
+      "platformlar": [
+        "migros"
+      ],
+      "kosul": {
+        "kart": [
+          "maximum"
+        ],
+        "kanal": "hepsi",
+        "sinir": "Aylık toplam en fazla 300 TL iade, katılımdan itibaren 12 ay",
+        "not": "Yalnızca ON Maximum kredi kartı / sanal kredi kartı; banka kartı dahil değil. MIGROSYEMEKON davet koduyla ilk kez ON müşterisi olmak ve ilk harcamadan önce 'Hemen Katıl' gerekir. Katılım son günü 31.12.2026. Listede ON yok; Maximum programında olduğu için en yakın seçenek 'maximum'."
+      },
+      "odul": {
+        "tur": "iade",
+        "yuzde": 50,
+        "enFazla": 300
+      },
+      "uygulama": {
+        "yontem": "katil"
+      },
+      "birlesir": null,
+      "baslangic": null,
+      "bitis": null,
+      "kaynak": "https://on.com.tr/kampanyalar/migros-yemek-kampanyasi",
+      "dogrulama": "2026-12-14",
+      "not": "ON resmî sayfasında 1–31 Aralık 2026 katılım dönemiyle doğrulandı; yeni müşteriye özel ve yalnızca ON Maximum kartında geçtiği için (tüm Maximum kartlara değil) tarihsiz tutuldu."
+    },
+    {
+      "id": "garanti-bonus-yemek-platformu-300",
+      "ad": "Bonus ile seçili yemek platformlarında her 300 TL harcamaya 100 TL bonus (toplam 300 TL)",
+      "saglayici": "Garanti BBVA Bonus",
+      "tur": "banka",
+      "platformlar": [
+        "yemeksepeti",
+        "trendyol"
+      ],
+      "kosul": {
+        "kart": [
+          "bonus"
+        ],
+        "enAzSepet": 300,
+        "kanal": "hepsi",
+        "sinir": "Toplam en fazla 300 TL bonus"
+      },
+      "odul": {
+        "tur": "puan",
+        "tutar": 100,
+        "enFazla": 300,
+        "birim": "bonus"
+      },
+      "uygulama": {
+        "yontem": "katil"
+      },
+      "birlesir": true,
+      "baslangic": null,
+      "bitis": null,
+      "kaynak": "https://kartavantaj.com/marka/uber-eats-trendyol-go/turkcell",
+      "dogrulama": "2026-12-14",
+      "not": "Yalnızca derleme sitelerinde (kartavantaj, getkampania) 31.12.2026 bitişli görüldü; bonus.com.tr'de doğrulanamadı (Yemeksepeti ve Migros Yemek marka sayfaları 'aktif kampanya yok' diyor). Hangi platformların dahil olduğu ve katılım yöntemi kesin değil."
+    },
+    {
+      "id": "ziraat-bankkart-mastercard-ys-150",
+      "ad": "Bankkart Mastercard ile Yemeksepeti'nde 150 TL indirim",
+      "saglayici": "Ziraat Bankası",
+      "tur": "banka",
+      "platformlar": [
+        "yemeksepeti"
+      ],
+      "kosul": {
+        "kart": [
+          "bankkart"
+        ],
+        "kanal": "hepsi",
+        "not": "Yalnızca Mastercard logolu Bankkart."
+      },
+      "odul": {
+        "tur": "aninda",
+        "tutar": 150
+      },
+      "uygulama": {
+        "yontem": "kart-ile-ode"
+      },
+      "birlesir": null,
+      "baslangic": null,
+      "bitis": null,
+      "kaynak": "https://www.getkampania.com/markalar/yemeksepeti-kampanyalari",
+      "dogrulama": "2026-12-14",
+      "not": "Yalnızca bir derleme sitesinde (getkampania) en az sepet ve tarih olmadan görüldü; Ziraat'in kendi sayfasında bulunamadı, güncelliği belirsiz."
     }
   ],
-  "surum": 3,
+  "surum": 4,
   "yayin": "2026-12-14",
   "bicim": "kupon-katalog/1"
 }
